@@ -1,6 +1,6 @@
-# Stock Simulator
+# Quantitative Trading and Analytics
 
-A paper trading platform for Indian (NSE) stocks. Users get virtual money to buy and sell stocks, track their portfolio and profit/loss in real time, and get alerts when a chart pattern is detected. It also has an admin panel for controlling the market and spotting suspicious trading.
+A stock simulator and paper trading platform for Indian (NSE) stocks. Users get virtual money to buy and sell stocks, track their portfolio and profit/loss in real time, and get alerts when a chart pattern is detected. It also has an admin panel for controlling the market and spotting suspicious trading.
 
 - Live demo: https://stock-simulator-production.vercel.app/
 
